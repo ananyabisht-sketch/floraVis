@@ -1,0 +1,62 @@
+# FloraVis
+
+FloraVis is an interactive WebGL-based procedural lily visualization.
+
+## About
+
+This project represents a digital lily generated using mathematical geometry, point-cloud rendering, WebGL shaders and real-time interaction.
+
+## Features
+
+- Interactive 360-degree rotation
+- Mouse drag controls
+- Scroll-based zoom
+- Clickable flower components
+- Procedural petal generation
+- Point-cloud rendering
+- Bézier curve-based stem
+- Vector-based leaf orientation
+- GPU-based lighting
+- Engineering information panel
+- Pause and resume simulation
+
+## Controls
+
+| Action | Function |
+|---|---|
+| Drag mouse | Rotate the flower |
+| Scroll | Zoom in and out |
+| Click | Inspect flower components |
+| Spacebar | Pause or resume animation |
+
+## Engineering Concepts
+
+- Parametric surface modelling
+- 3D coordinate systems
+- Bézier curves
+- Vector mathematics
+- Surface normals
+- Lighting calculations
+- Particle systems
+- GPU rendering
+- WebGL shaders
+- Procedural generation
+
+## Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+- WebGL
+
+## How to Run
+
+Open the `index.html` file in Google Chrome or any modern web browser.
+
+## Live Demo
+
+Add your GitHub Pages link here after publishing.
+
+## Author
+
+Ananya Bisht
